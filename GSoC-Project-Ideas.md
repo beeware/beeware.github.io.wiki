@@ -1,5 +1,3 @@
-# Google Summer of Code Project Ideas
-
 So you're looking for inspiration for your Google Summer of Code project application? Here's a collection of ideas to get you started. You don't *have* to take something from this list; If you've got an interesting idea of your own, feel free to propose it. This is a list of pre-approved ideas.
 
 If you want to propose something of your own, keep in mind that we're looking for contributions to improve BeeWare libraries, not projects that *use* BeeWare libraries. Proposals to "build an app that does X using Toga" will not be accepted.
