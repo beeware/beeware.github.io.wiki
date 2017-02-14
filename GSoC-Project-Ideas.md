@@ -34,6 +34,8 @@ When preparing your proposal, you should nominate which project you're intending
 
 Extensive Python coding experience is not necessary, but prior Python experience would be highly valuable.
 
+Knowledge of Github Pull Request workflows and unit testing methodology would also be beneficial.
+
 ### Project Outcomes
 
 BeeWare has a history of mentoring contributors to their first open source contributions. We've been able to take contributors with very little coding experience and get them a commit in a BeeWare project. We'd expect to see the same for a GSoC student. The work can be delivered in small pieces; we'd expect to see small pull requests submitted regularly for review as candidates for merging into the master branch. Completing a single data type and all it's interfaces should be entirely achievable; completing several data types is not out of the question, depending on the student. If the student's work is of a high enough quality, they may even be offered a position on the maintainer team.
