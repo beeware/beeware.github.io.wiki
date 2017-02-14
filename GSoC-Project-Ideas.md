@@ -2,11 +2,17 @@ So you're looking for inspiration for your Google Summer of Code project applica
 
 If you want to propose something of your own, keep in mind that we're looking for contributions to improve BeeWare libraries, not projects that *use* BeeWare libraries. Proposals to "build an app that does X using Toga" will not be accepted.
 
-## Major projects
+## Two Major projects: Python on the JVM; Python in the Browser
 
-The two projects we're focussing on for the GSoC are VOC and Batavia. VOC is a transpiler that converts Python code into Java class files so Python code can run in the JVM. Batavia is a bytecode machine, written in Javascript, that allows CPython bytecode to run in a browser.
+BeeWare is an umbrella covering a large number of projects, but the two projects we're focussing on for the Google Summer of Code are **VOC** and **Batavia**. 
 
-Despite the different targets, both have very similar project requirements. There is a core engine that converts basic Python syntax into a format that will run in Java or Javascript - but the core language syntax is only a small part of what makes Python "Python". 
+**VOC** is a transpiler that converts Python code into Java class files so Python code can run in the JVM. This enables you to run Python code anywhere that there is a JVM - which includes Android phones. VOC exposes Java classes as Python classes, so you can extend Java code, implement Java interfaces, and access Java APIs from within Python. 
+
+**Batavia** is a bytecode machine, written in Javascript, that allows CPython bytecode to run in a browser. This means any server-side logic (say, validation logic for a credit card field) can be shipped to the browser and run exactly the same as it would on the server. You also have full access to the DOM, and any native Javascript code, which can be accessed as native Python objects, so if you want, you can write a web app with dynamic on-screen behavior without ever writing a line of Javascript.
+
+### Project Details
+
+Despite the different targets, both projects have very similar requirements. There is a core engine that converts basic Python syntax into a format that will run in Java or Javascript - but the core language syntax is only a small part of what makes Python "Python". 
 
 There's also the behaviour of the builtin data types. If you construct a primitive object (say, a `str` or `int`) in Python, you can manipulate it - you can use standard operators (`+`, `-`, and so on), and each data type will have a number of methods associated with it (for example, you can call `upper()` on a string to turn it into upper case). We need to make sure that every data type provided by Python is available to VOC or Batavia, implementing the same behaviour as CPython. In many cases, this will just mean throwing an exception - for example, if you try and *subtract* anything from a Python `str`, Python will raise an error, no matter what the other object is. But in other cases, you may need to implement complex logic (for example, the format substitution behaviour of the `%` operator on a `str`).
 
@@ -20,11 +26,29 @@ Implementing the data types and the standard library is a big task. We've implem
 
 When preparing your proposal, you should nominate which project you're intending to work on (VOC or Batavia), and describe which type(s) or standard library module(s) you're planning to work on. Depending on your level of proficiency with Javascript or Java, you may find that you have enough time to work on more than one data type, or more than one standard library module - if that's the case, suggest as many data types or libraries as you feel you'll be able to manage.
 
+### Skills
+
+**VOC** requires a working knowledge of Java programming. This includes basic syntax and semantics, and the capabilities of the standard library when dealing with collections, primitive data types, and so on.
+
+**Batavia** requires a working knowledge of Javascript programming. Knowledge of Webpack, npm packaging, and emerging ES201X language extensions would be beneficial, but not essential.
+
+Extensive Python coding experience is not necessary, but prior Python experience would be highly valuable.
+
+### Project Outcomes
+
+BeeWare has a history of mentoring contributors to their first open source contributions. We've been able to take contributors with very little coding experience and get them a commit in a BeeWare project. We'd expect to see the same for a GSoC student. The work can be delivered in small pieces; we'd expect to see small pull requests submitted regularly for review as candidates for merging into the master branch. Completing a single data type and all it's interfaces should be entirely achievable; completing several data types is not out of the question, depending on the student. If the student's work is of a high enough quality, they may even be offered a position on the maintainer team.
+
+### Additional info
+
+The primary mentors for this project will be [Russell Keith-Magee](@freakboy3742) and [Katie McLaughlin](@glasnt). Additional Batavia mentoring will be provided by [Chris Swenson](@swenson) and [Philip James](@phildini). Additional VOC mentoring will be provided by [Elias Dorneles](@eliasdorneles) and [Chiang Fong Lee](@cflee).
+
+### Questions?
+
 If you want any more details about these projects, jump onto our [Gitter channel](https://gitter.im/pybee/general) and ask!
 
 ## Quickfire list
 
-If these projects aren't of interest to you, here's a selection of project ideas that need more elaboration. All of these could be turned into a full GSoC project - they just need a bit more thought on your part. Again, if you want any more details about any of the projects on this list, jump onto our [Gitter channel](https://gitter.im/pybee/general) and ask!
+If the two main projects aren't of interest to you, here's a selection of project ideas that need more elaboration. All of these could be turned into a full GSoC project - they just need a bit more thought on your part. Again, if you want any more details about any of the projects on this list, jump onto our [Gitter channel](https://gitter.im/pybee/general) and ask!
 
 ### VOC
 
