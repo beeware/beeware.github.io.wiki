@@ -1,4 +1,4 @@
-So you want to work with BeeWare for the Google Summer of Code? Here's a step by step guide describing what you need to do to be one of our selected students.
+So you want to work with [BeeWare](http://pybee.org) for the [Google Summer of Code](https://summerofcode.withgoogle.com)? Here's a step by step guide describing what you need to do to be [one of our selected students](https://summerofcode.withgoogle.com/organizations/6753972695072768/).
 
 ## Try out one of the projects
 
