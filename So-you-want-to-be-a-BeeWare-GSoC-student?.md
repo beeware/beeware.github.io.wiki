@@ -39,7 +39,7 @@ The BeeWare community will read your proposal and provide feedback. You should r
 
 ## Formally submit the project idea to GSoC
 
-Once you're happy with your proposal, you can formally submit it to Google through the Summer of Code portal. When the application deadline expires, the BeeWare maintainer teem will review all the applications we receive, and select our preferred candidates.
+Once you're happy with your proposal, you can formally submit it to Google through the Summer of Code portal. When the application deadline expires, the BeeWare maintainer team will review all the applications we receive, and select our preferred candidates.
 
 ## Good luck!
 
