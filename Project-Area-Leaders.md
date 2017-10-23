@@ -2,7 +2,7 @@ BeeWare, despite being such a young project, has a huge surface area for an Open
 
 To help with this, BeeWare has **Project Area Leaders**.
 
-A Project Area Leader is responsible for their area of the project. They're empowered to file issues, do issue triage, approve and merge PRs, and help set the direction of their part of BeeWare. Their role is to keep improving their part as part of the larger fabric of BeeWare.
+A Project Area Leader is a core team member responsible for their area of the project. They're empowered to file issues, do issue triage, approve and merge PRs, and help set the direction of their part of BeeWare. Their role is to keep improving their part as part of the larger fabric of BeeWare.
 
 More detail about expectations for Project Area Leaders is at the bottom of this page.
 
