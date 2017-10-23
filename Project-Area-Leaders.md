@@ -1,4 +1,4 @@
-BeeWare, despite being such a young project, has a huge surface area for an Open Source project. BeeWare is also entirely run by volunteers, and it's quickly becoming unfeasible for the project founder or the core contributors to stay on top of all the changes going on across the project.
+BeeWare, despite being such a young project, has a huge surface area for an Open Source project. BeeWare is also entirely run by volunteers, and it's grown beyond the point where it's realistic for the project founder or the core contributors to stay on top of all the changes going on across the project.
 
 To help with this, BeeWare has **Project Area Leaders**.
 
