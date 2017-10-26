@@ -39,6 +39,7 @@ Current Project Areas, and their leaders, are listed below. This is not an exhau
 * BeeKeeper - ?
     * Comb - ?
     * Waggle - ?
+* pybee.github.io (the pybee.org website)
 * Rubicon - ?
 * Colosseum - ?
 * Duvet - ?
