@@ -2,7 +2,7 @@ BeeWare, despite being such a young project, has a huge surface area for an Open
 
 To help with this, BeeWare has **Project Area Leaders**.
 
-A Project Area Leader is responsible for their area of the project. They're empowered to file issues, do issue triage, approve and merge PRs, and help set the direction of their part of BeeWare. Their role is to keep improving their part as part of the larger fabric of BeeWare.
+A Project Area Leader is responsible for their area of the project. They're empowered to file issues, do issue triage, approve and merge PRs, and help set the direction of their part of BeeWare. Their role is to keep improving their part as part of the larger fabric of BeeWare, and while following the [Core Team guidelines](https://pybee.org/contributing/core-team/).
 
 More detail about expectations for Project Area Leaders is at the bottom of this page.
 
@@ -57,3 +57,4 @@ Current Project Areas, and their leaders, are listed below. This is not an exhau
 * Being a Project Area Leader should not be viewed as the BeeWare project demanding work of volunteers.
     * There is no shame or blame from us in a Project Area Leader realizing the load is too high and they have to step down.
     * Being a Project Area Leader is entirely "challenge by choice", and we are grateful for any time a volunteer gives.
+* Project Area Leaders should aspire to follow the [core team guidelines](https://pybee.org/contributing/core-team/). 
