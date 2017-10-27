@@ -58,4 +58,6 @@ Current Project Areas, and their leaders, are listed below. This is not an exhau
 * Being a Project Area Leader should not be viewed as the BeeWare project demanding work of volunteers.
     * There is no shame or blame from us in a Project Area Leader realizing the load is too high and they have to step down.
     * Being a Project Area Leader is entirely "challenge by choice", and we are grateful for any time a volunteer gives.
-* Project Area Leaders should aspire to follow the [core team guidelines](https://pybee.org/contributing/core-team/). 
+* Project Area Leaders should aspire to follow the [core team guidelines](https://pybee.org/contributing/core-team/).
+* Project Area Leaders can still work on other parts of BeeWare
+    * Being a Project Area Leader is the core team recognizing expertise and dedication, not trying to limit what a member can do.
