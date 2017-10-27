@@ -20,12 +20,12 @@ Above all, a Project Area Leader is supposed to keep their area _moving_. Their 
 
 Current Project Areas, and their leaders, are listed below. This is not an exhaustive list, but a good starting point. Any currently unclaimed project could potentially be claimed by you reading this - check in with the gitter chat and ask if you have interest.
 
-* VoC - ?
+* VoC - @eliasdorneles
 * Batavia - ?
 * Toga (core) - ?
     * iOS - @phildini
     * Cocoa/MacOS - @phildini
-    * Android - ?
+    * Android - @eliasdorneles
     * GTK - ?
     * qt - ?
     * Django - ?
