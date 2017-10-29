@@ -28,3 +28,6 @@ In discussions with various people, it's become clear that one of the biggest im
 # Other ideas
 * Use this relaunch as an opportunity to formally rename as BeeWare (beeware.org, etc)
 * Look at how we could use adwords and other promotion mechanisms to spend a little cash to drive people outside the "friends and followers" demographic to sign up, learn about BeeWare, etc.
+
+Comments from @phildini:
+* right now navigation is super tricky. Even if the content itself doesn't change, the organization should. 
