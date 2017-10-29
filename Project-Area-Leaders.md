@@ -23,8 +23,8 @@ Current Project Areas, and their leaders, are listed below. This is not an exhau
 * VoC - @eliasdorneles
 * Batavia - ?
 * Toga (core) - ?
-    * iOS - @phildini
-    * Cocoa/MacOS - @phildini
+    * iOS - @Ocupe, @phildini
+    * Cocoa/MacOS - @Ocupe, @phildini
     * Android - @eliasdorneles
     * GTK - ?
     * qt - ?
