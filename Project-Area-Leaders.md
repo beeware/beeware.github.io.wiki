@@ -40,7 +40,7 @@ Current Project Areas, and their leaders, are listed below. This is not an exhau
     * Comb - ?
     * Waggle - ?
 * pybee.github.io (the pybee.org website) - @glasnt, @goanpeca
-* Rubicon - ?
+* Rubicon - @dgelessus
 * Colosseum - ?
 * Duvet - ?
 * Cricket - ?
